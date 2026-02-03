@@ -1,4 +1,4 @@
-# MENTORx37
+# MENTORx46
 
 > AI-Powered Career Assistant for smarter job search, resume optimization, mock interviews, and industry insights.
 
@@ -139,3 +139,4 @@ This project is licensed under the MIT License.
 ---
 
 If you found this project helpful, please give it a star!
+
