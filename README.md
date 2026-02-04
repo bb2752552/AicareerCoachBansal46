@@ -42,7 +42,6 @@
 1. **Clone the repository**
 ```bash
 git clone https://github.com/bb2752552/AicareerCoachBansal46.git
-cd MENTORx37
 ```
 
 2. **Install dependencies**
@@ -139,5 +138,6 @@ This project is licensed under the MIT License.
 ---
 
 If you found this project helpful, please give it a star!
+
 
 
